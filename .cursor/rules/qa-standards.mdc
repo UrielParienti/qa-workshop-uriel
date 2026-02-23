@@ -8,3 +8,4 @@ alwaysApply: true
 - Use **Yarn** for all package management (never npm).
 - All code must be compatible with **Node 23**.
 - Components must show a "Loading..." state during API calls.
+- Every e2e test run MUST generate a styled HTML report by running `node scripts/generate-report.mjs` after `playwright test`. Use `yarn test:e2e:report` to do both in one step. Report files are saved to `reports/` with the naming convention `<suiteName>_<YYYY-MM-DD>_<HH-mm-ss>.html`.
